@@ -1,0 +1,467 @@
+comment,sentiment
+Doctor was very helpful,Positive
+Service was excellent,Positive
+Very bad experience,Negative
+Waiting time is too long,Negative
+Consultation was okay,Neutral
+Not satisfied with service,Negative
+Very friendly doctor,Positive
+Average experience,Neutral
+Doctor explained clearly,Positive
+Treatment was effective,Positive
+Staff was rude,Negative
+Too much delay,Negative
+Good consultation,Positive
+Okay service,Neutral
+Not happy with doctor,Negative
+Very professional staff,Positive
+Clean hospital,Positive
+Bad management,Negative
+Long waiting hours,Negative
+Satisfactory experience,Neutral
+Doctor listened carefully,Positive
+Nurse was kind and helpful,Positive
+Poor service quality,Negative
+Too crowded and noisy,Negative
+It was fine,Neutral
+Doctor gave clear instructions,Positive
+Helpful consultation,Positive
+Unprofessional behavior,Negative
+Very slow response,Negative
+Nothing special,Neutral
+Good experience overall,Positive
+Excellent diagnosis,Positive
+Worst consultation ever,Negative
+Doctor was late,Negative
+It was average,Neutral
+Highly recommended doctor,Positive
+Very caring staff,Positive
+Staff ignored patients,Negative
+Terrible waiting time,Negative
+Neutral experience,Neutral
+Doctor was polite,Positive
+Quick and efficient service,Positive
+Bad attitude of staff,Negative
+Delayed treatment,Negative
+It was okay,Neutral
+Very supportive doctor,Positive
+Clean and hygienic clinic,Positive
+Doctor didn’t listen,Negative
+Long queue,Negative
+Normal consultation,Neutral
+Great service,Positive
+Doctor was knowledgeable,Positive
+Very disappointing service,Negative
+Rude receptionist,Negative
+Nothing impressive,Neutral
+Very good experience,Positive
+Doctor gave proper time,Positive
+Poor hygiene,Negative
+Extremely slow service,Negative
+Just okay,Neutral
+Friendly environment,Positive
+Satisfied with consultation,Positive
+Bad communication,Negative
+Too expensive for service,Negative
+It was decent,Neutral
+Doctor was experienced,Positive
+Helpful staff,Positive
+Unclean environment,Negative
+Very long waiting time,Negative
+Average service,Neutral
+Doctor was attentive,Positive
+Professional consultation,Positive
+Staff was careless,Negative
+Not worth the time,Negative
+Moderate experience,Neutral
+Doctor explained treatment well,Positive
+Good behavior from staff,Positive
+Bad service overall,Negative
+Doctor rushed the consultation,Negative
+Neither good nor bad,Neutral
+Very nice doctor,Positive
+Fast service,Positive
+Doctor was not helpful,Negative
+Very poor experience,Negative
+It was fine overall,Neutral
+Excellent care,Positive
+Doctor was understanding,Positive
+Lack of proper guidance,Negative
+Very unorganized system,Negative
+Nothing unusual,Neutral
+Doctor was supportive,Positive
+Well maintained hospital,Positive
+Very careless staff,Negative
+Delayed response,Negative
+Okayish experience,Neutral
+Doctor was friendly,Positive
+Satisfied with service,Positive
+Bad overall experience,Negative
+Too much waiting,Negative
+Average consultation,Neutral
+I am very happy,Positive
+I feel great,Positive
+This is amazing,Positive
+I am satisfied,Positive
+I love this service,Positive
+This made me happy,Positive
+I am sad,Negative
+I feel sad,Negative
+This is terrible,Negative
+I hate this,Negative
+Very disappointing,Negative
+Worst experience,Negative
+I am unhappy,Negative
+This is bad,Negative
+Not good at all,Negative
+Very poor service,Negative
+I feel joy,Positive
+I feel happy,Positive
+I feel great,Positive
+I am joyful,Positive
+This makes me happy,Positive
+I am feeling good,Positive
+I am very happy today,Positive
+I feel amazing,Positive
+I am excited,Positive
+I love this,Positive
+I feel sad,Negative
+I feel depressed,Negative
+I feel terrible,Negative
+I am unhappy,Negative
+This makes me sad,Negative
+I am feeling bad,Negative
+I hate this,Negative
+I feel angry,Negative
+I feel frustrated,Negative
+I am upset,Negative
+I am feeling better,Positive
+I feel better now,Positive
+I am recovering,Positive
+Things are improving,Positive
+I feel much better today,Positive
+I am okay now,Positive
+I am getting better,Positive
+My condition improved,Positive
+I feel good now,Positive
+I am doing well,Positive
+I am not feeling better,Negative
+Still feeling bad,Negative
+No improvement,Negative
+I feel worse,Negative
+Condition is getting worse,Negative
+I feel very happy today,Positive
+I am extremely satisfied,Positive
+This service made me smile,Positive
+I feel relieved now,Positive
+Everything is going well,Positive
+I am enjoying this experience,Positive
+This is wonderful,Positive
+I feel fantastic,Positive
+I am grateful for the help,Positive
+This is very helpful,Positive
+I feel safe and comfortable,Positive
+Things are improving,Positive
+I feel much better now,Positive
+My condition has improved,Positive
+I am recovering well,Positive
+I feel strong and healthy,Positive
+I am in a good mood,Positive
+This made my day better,Positive
+I feel positive about this,Positive
+I am satisfied with the results,Positive
+Doctor handled the case well,Positive
+Quick and effective treatment,Positive
+Very supportive environment,Positive
+The process was smooth,Positive
+I am thankful for the support,Positive
+Good response from the doctor,Positive
+Very clear explanation,Positive
+Service exceeded expectations,Positive
+Doctor was very kind,Positive
+Everything was perfect,Positive
+I feel very sad,Negative
+I am disappointed,Negative
+This is frustrating,Negative
+I feel terrible,Negative
+I am not happy with this,Negative
+This made things worse,Negative
+I feel worse now,Negative
+My condition is getting worse,Negative
+This is unacceptable,Negative
+I am upset about this,Negative
+Very poor experience,Negative
+Doctor was careless,Negative
+No improvement at all,Negative
+I feel weak and sick,Negative
+Very disappointing result,Negative
+This service is bad,Negative
+I am unhappy with treatment,Negative
+I feel stressed and anxious,Negative
+This is not helpful,Negative
+Very rude behavior,Negative
+The system is broken,Negative
+Doctor ignored my concerns,Negative
+Long waiting and no result,Negative
+I feel neglected,Negative
+Service quality is poor,Negative
+I regret using this,Negative
+This was a waste of time,Negative
+Very uncomfortable experience,Negative
+I feel worse than before,Negative
+Nothing worked,Negative
+It is okay,Neutral
+This is average,Neutral
+Nothing special about this,Neutral
+It works fine,Neutral
+I have mixed feelings,Neutral
+Service is acceptable,Neutral
+It is manageable,Neutral
+No major issues,Neutral
+It was neither good nor bad,Neutral
+Average consultation,Neutral
+The experience was normal,Neutral
+Not too bad,Neutral
+Not too good either,Neutral
+It is fine for now,Neutral
+I can’t say much,Neutral
+It is just okay,Neutral
+Moderate experience,Neutral
+Nothing impressive,Neutral
+The service was decent,Neutral
+I feel neutral about this,Neutral
+It was alright,Neutral
+Basic level service,Neutral
+No strong opinion,Neutral
+It is tolerable,Neutral
+I don’t feel anything special,Neutral
+Just a normal day,Neutral
+Neither satisfied nor dissatisfied,Neutral
+The experience was okayish,Neutral
+It is standard,Neutral
+No noticeable change,Neutral
+I am very happy today,Positive
+I feel joyful and relaxed,Positive
+This made me really happy,Positive
+I am feeling much better now,Positive
+I feel good about this,Positive
+Everything is going great,Positive
+I am satisfied with the service,Positive
+The doctor helped me a lot,Positive
+I am grateful for the support,Positive
+This experience was wonderful,Positive
+I feel relieved after the consultation,Positive
+My condition has improved,Positive
+I am recovering quickly,Positive
+Things are improving day by day,Positive
+I feel strong and healthy now,Positive
+I am in a good mood,Positive
+This was very helpful,Positive
+The treatment worked well,Positive
+I feel confident now,Positive
+I am pleased with the results,Positive
+Great service and friendly staff,Positive
+Quick and effective response,Positive
+The explanation was very clear,Positive
+I am comfortable and satisfied,Positive
+I feel calm and happy,Positive
+This is excellent care,Positive
+I love how smooth this was,Positive
+Everything was handled perfectly,Positive
+Very positive experience overall,Positive
+I feel optimistic now,Positive
+I am okay now and feeling fine,Positive
+I am getting better each day,Positive
+The outcome is good,Positive
+I am doing well after treatment,Positive
+I feel much more relaxed now,Positive
+I am happy with the consultation,Positive
+The service exceeded my expectations,Positive
+Very caring and supportive staff,Positive
+I feel safe and well taken care of,Positive
+I am thankful for the help I received,Positive
+I feel very sad,Negative
+I am extremely disappointed,Negative
+This made me feel worse,Negative
+I feel terrible today,Negative
+I am not happy with this,Negative
+The experience was bad,Negative
+I am feeling worse now,Negative
+My condition is getting worse,Negative
+This is unacceptable service,Negative
+I feel upset and frustrated,Negative
+Very poor experience overall,Negative
+The doctor was not helpful,Negative
+No improvement at all,Negative
+I feel weak and sick,Negative
+The results are disappointing,Negative
+This service is very bad,Negative
+I am unhappy with the treatment,Negative
+I feel stressed and anxious,Negative
+Nothing worked for me,Negative
+Very rude behavior from staff,Negative
+The system is slow and broken,Negative
+I was ignored during consultation,Negative
+Long waiting with no benefit,Negative
+I feel neglected and unheard,Negative
+Service quality is very poor,Negative
+I regret using this service,Negative
+This was a waste of time,Negative
+Very uncomfortable experience,Negative
+I feel worse than before,Negative
+Things are not improving,Negative
+I am not feeling better,Negative
+The treatment did not help,Negative
+I feel angry about this,Negative
+This is the worst experience,Negative
+I am dissatisfied with everything,Negative
+The staff was careless,Negative
+I feel confused and upset,Negative
+Nothing was explained properly,Negative
+I feel drained and unhappy,Negative
+The outcome is bad,Negative
+It is okay overall,Neutral
+This is an average experience,Neutral
+Nothing special about the service,Neutral
+It works fine for now,Neutral
+I have mixed feelings about this,Neutral
+The service is acceptable,Neutral
+It is manageable,Neutral
+No major issues observed,Neutral
+Neither good nor bad,Neutral
+Average consultation experience,Neutral
+The experience was normal,Neutral
+Not too bad,Neutral
+Not too good either,Neutral
+It is fine for now,Neutral
+I cannot say much about it,Neutral
+It is just okay,Neutral
+Moderate experience overall,Neutral
+Nothing impressive here,Neutral
+The service was decent,Neutral
+I feel neutral about this,Neutral
+It was alright,Neutral
+Basic level service,Neutral
+No strong opinion from me,Neutral
+It is tolerable,Neutral
+No noticeable change,Neutral
+Just a regular experience,Neutral
+Neither satisfied nor dissatisfied,Neutral
+The experience was okayish,Neutral
+Standard level service,Neutral
+No major improvement or decline,Neutral
+The consultation was handled efficiently and professionally,Positive
+The doctor provided clear and accurate diagnosis,Positive
+The medical advice was very helpful and precise,Positive
+The consultation process was smooth and well organized,Positive
+I am satisfied with the quality of care provided,Positive
+The doctor explained the treatment plan clearly,Positive
+The response time was quick and effective,Positive
+The service met my expectations,Positive
+The consultation was thorough and informative,Positive
+The doctor addressed all my concerns properly,Positive
+The platform is user-friendly and reliable,Positive
+The healthcare staff was cooperative and professional,Positive
+The diagnosis was accurate and helpful,Positive
+I am satisfied with the consultation experience,Positive
+The treatment recommendations were appropriate,Positive
+The doctor showed good knowledge and expertise,Positive
+The system provided timely updates,Positive
+The consultation experience was excellent,Positive
+The medical support was reliable and effective,Positive
+The doctor provided detailed explanations,Positive
+The service quality was high,Positive
+The consultation was completed without delays,Positive
+The process was transparent and efficient,Positive
+The advice given was practical and useful,Positive
+The interaction was professional and respectful,Positive
+The platform ensured smooth communication,Positive
+The doctor handled the case carefully,Positive
+The service was dependable and consistent,Positive
+The consultation improved my understanding of the condition,Positive
+The experience was satisfactory and well managed,Positive
+The consultation process was delayed unnecessarily,Negative
+The doctor did not provide clear explanations,Negative
+The service quality was poor and unsatisfactory,Negative
+The response time was very slow,Negative
+The consultation lacked proper attention,Negative
+The medical advice was not helpful,Negative
+The system experienced frequent errors,Negative
+The doctor seemed inexperienced,Negative
+The communication was unclear and confusing,Negative
+The consultation did not meet expectations,Negative
+The platform is difficult to use,Negative
+The diagnosis was not convincing,Negative
+The staff was unresponsive,Negative
+The consultation was incomplete,Negative
+The service was unreliable,Negative
+The doctor did not address my concerns,Negative
+The process was disorganized,Negative
+The system failed during consultation,Negative
+The experience was frustrating,Negative
+The treatment recommendations were unclear,Negative
+The doctor rushed through the consultation,Negative
+The platform performance was poor,Negative
+The interaction lacked professionalism,Negative
+The consultation was not satisfactory,Negative
+The advice given was not useful,Negative
+The service needs significant improvement,Negative
+The experience was below expectations,Negative
+The doctor was not attentive,Negative
+The consultation quality was low,Negative
+The system was unstable during use,Negative
+The consultation was average,Neutral
+The service was acceptable,Neutral
+The experience was neither good nor bad,Neutral
+The consultation met basic requirements,Neutral
+The platform works as expected,Neutral
+The response time was moderate,Neutral
+The service quality was standard,Neutral
+The consultation was okay,Neutral
+The experience was normal,Neutral
+The system performance was adequate,Neutral
+The interaction was standard,Neutral
+The consultation was completed successfully,Neutral
+The service was manageable,Neutral
+The platform is functional,Neutral
+The consultation was routine,Neutral
+The experience was satisfactory,Neutral
+The response was average,Neutral
+The system is usable,Neutral
+The consultation was fine,Neutral
+The service is acceptable overall,Neutral
+The experience was moderate,Neutral
+The consultation process was standard,Neutral
+The system met minimum expectations,Neutral
+The service was neither impressive nor poor,Neutral
+The interaction was neutral,Neutral
+The consultation outcome was acceptable,Neutral
+The platform performance was average,Neutral
+The service was adequate,Neutral
+The experience was ordinary,Neutral
+The consultation was neither efficient nor inefficient,Neutral
+The battery life is excellent,Positive
+The phone heats up quickly,Negative
+Average camera quality,Neutral
+The display is bright and sharp,Positive
+The charger stopped working after a week,Negative
+Amazing performance for the price,Positive
+The camera quality is disappointing,Negative
+Battery backup is decent,Neutral
+Very smooth user experience,Positive
+The phone lags during gaming,Negative
+Fast boot time and excellent performance,Positive
+The laptop overheats frequently,Negative
+Build quality is average,Neutral
+Keyboard feels premium,Positive
+Battery drains too quickly,Negative
+The fabric quality is excellent,Positive
+Color faded after first wash,Negative
+Fits as expected,Neutral
+Very comfortable to wear,Positive
+Material feels cheap,Negative
+Value for money product,Positive
+Packaging was damaged,Negative
+Product is okay for the price,Neutral
+Highly recommended purchase,Positive
+Not worth the money,Negative

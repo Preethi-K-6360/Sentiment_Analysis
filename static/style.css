@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #5f2c82, #49a09d);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 30px;
+    width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    color: white;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 90%;
+    height: 100px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    box-shadow: 0 0 10px cyan;
+}
+
+button {
+    padding: 12px 25px;
+    background: #0f2027;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #203a43;
+    transform: scale(1.05);
+}
+
+.result-card {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    animation: pop 0.4s ease;
+}
+
+.positive {
+    background: rgba(0, 255, 0, 0.2);
+    color: #00ff88;
+}
+
+.negative {
+    background: rgba(255, 0, 0, 0.2);
+    color: #ff4d4d;
+}
+
+.neutral {
+    background: rgba(200, 200, 200, 0.2);
+    color: #ddd;
+}
+
+.loader {
+    margin-top: 15px;
+    border: 4px solid #fff;
+    border-top: 4px solid cyan;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    animation: spin 1s linear infinite;
+    display: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes pop {
+    from {transform: scale(0.8);}
+    to {transform: scale(1);}
+}

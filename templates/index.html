@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💬 Sentiment Analysis</h1>
+
+    <form id="form">
+        <textarea id="comment" name="comment" placeholder="Enter your comment..." required></textarea>
+        <br>
+        <button type="submit">Analyze</button>
+    </form>
+
+    <!-- ✅ Loader added -->
+    <div id="loader" style="display:none; margin-top:10px;">⏳ Analyzing...</div>
+
+    <!-- ✅ Result -->
+    <div id="result"></div>
+
+    <!-- ✅ Chart moved inside -->
+    <div id="chart"></div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("form");
+    const resultDiv = document.getElementById("result");
+    const loader = document.getElementById("loader");
+    const chartDiv = document.getElementById("chart");
+
+    console.log("JS Loaded ✅");
+
+    form.addEventListener("submit", async function(e) {
+        e.preventDefault();
+        console.log("Form submitted ✅");
+
+        let comment = document.getElementById("comment").value;
+
+        loader.style.display = "block";
+        resultDiv.innerHTML = "";
+        chartDiv.innerHTML = "";
+
+        try {
+            let response = await fetch("/", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/x-www-form-urlencoded"
+                },
+                body: "comment=" + encodeURIComponent(comment)
+            });
+
+            let data = await response.json();
+
+            loader.style.display = "none";
+
+            let prediction = data.prediction;
+            let confidence = (data.confidence * 100).toFixed(2);
+
+            let className = "neutral";
+            let emoji = "😐";
+
+            if (prediction === "Positive") {
+                className = "positive";
+                emoji = "😊";
+            } else if (prediction === "Negative") {
+                className = "negative";
+                emoji = "🙁";
+            }
+
+            // ✅ Result UI
+            resultDiv.innerHTML = `
+                <div class="result-card ${className}">
+                    ${prediction} ${emoji}<br>
+                    <small>Confidence: ${confidence}%</small>
+                </div>
+            `;
+
+            // ✅ Chart UI
+            let probs = data.probabilities;
+
+            chartDiv.innerHTML = `
+                <div style="margin-top:15px; text-align:left;">
+                    <div>Positive: ${(probs.Positive * 100).toFixed(1)}%</div>
+                    <div style="background:green;height:10px;width:${probs.Positive * 100}%"></div>
+
+                    <div>Negative: ${(probs.Negative * 100).toFixed(1)}%</div>
+                    <div style="background:red;height:10px;width:${probs.Negative * 100}%"></div>
+
+                    <div>Neutral: ${(probs.Neutral * 100).toFixed(1)}%</div>
+                    <div style="background:gray;height:10px;width:${probs.Neutral * 100}%"></div>
+                </div>
+            `;
+
+        } catch (error) {
+            console.error("ERROR:", error);
+            loader.style.display = "none";
+            resultDiv.innerHTML = "<p style='color:red'>⚠️ Error getting result</p>";
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>
